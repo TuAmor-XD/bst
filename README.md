@@ -1,1 +1,2 @@
-# bst
+# BINARY SEARCH TREE
+
